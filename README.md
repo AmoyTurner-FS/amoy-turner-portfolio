@@ -79,6 +79,8 @@ My long term goal is to build a career in **System Administration, IT Operations
 
 A real time connected ecosystem consisting of mobile, web, and backend applications communicating through Socket.IO.
 
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmoyTurner-FS/Project-Multi-Device-Connected-Prototype-System)
+
 ### Technologies
 - React Native
 - React
@@ -109,6 +111,8 @@ A real time connected ecosystem consisting of mobile, web, and backend applicati
 ## 🧠 MindFlo Productivity Application
 
 A productivity mental health application designed to organize tasks, calendars, goals, and personal resources.
+
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmoyTurner-FS/MindFlo)
 
 ### Technologies
 - React
