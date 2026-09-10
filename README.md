@@ -75,6 +75,45 @@ My long term goal is to build a career in **System Administration, IT Operations
 
 # 💼 Featured Projects
 
+---
+
+### 🚗 CarFinder Vehicle Search Application
+
+A vehicle search application that allows users to search vehicle inventory by year, make, and model and view useful vehicle information in a simple and organized interface.
+
+[![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AmoyTurner-FS/202603-WDV349-TurnerAmoy)
+
+### Technologies
+
+- React
+- JavaScript
+- HTML
+- CSS
+- REST APIs
+- Git/GitHub
+
+### Highlights
+
+- Vehicle search by year, make, and model
+- Vehicle inventory results
+- Individual vehicle detail pages
+- Favorites functionality
+- Add vehicle functionality
+- Organized and user friendly interface
+- GitHub based project management and version control
+
+### Skills Demonstrated
+
+- Front End Development
+- API Integration
+- Application Development
+- State Management
+- Version Control
+- Troubleshooting
+- Project Management
+
+---
+
 ## 📱 Multi-Device Connected Prototype System
 
 A real time connected ecosystem consisting of mobile, web, and backend applications communicating through Socket.IO.
